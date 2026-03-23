@@ -1,0 +1,5 @@
+{
+  "name": "Cloud Cost Optimizer",
+  "description": "A strategic framework tool to analyze and reduce AWS cloud spend through actionable levers and service-specific best practices.",
+  "requestFramePermissions": []
+}
